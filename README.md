@@ -20,7 +20,6 @@ This project demonstrates the design, implementation, and documentation of a com
 Openframe-Studios-Capstone/
 ├── New_Openframe_Studios_Capstone.gns3 # Main GNS3 project file
 ├── configs/                            # Device configurations
-├── docs/                               # Project documentation and reports
 ├── images/                             # Network diagrams and screenshots
 └── project-files/                      # GNS3 project artifacts (generated)
 ```
@@ -141,9 +140,6 @@ This project demonstrates proficiency in:
 - Solution: Check that your terminal emulator is configured correctly
 
 ## Project Documentation
-
-### 📄 Reports
-- [BSCNE Functionality Report](docs/BSCNE_Functionality_Report_Final.docx) - Complete project documentation with test cases
 
 ### 📸 Screenshots & Diagrams
 - [Network Topology](images/Section-B-GNS3-Topology.png)
